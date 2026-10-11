@@ -1,0 +1,17 @@
+{
+  "name": "lauras-waakye-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp ordering bot backend for Laura's Waakye",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0",
+    "dotenv": "^16.4.5",
+    "bcrypt": "^5.1.1",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
